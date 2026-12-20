@@ -20,3 +20,9 @@ config/wifi_config.h
 # OS files
 .DS_Store
 Thumbs.db
+
+# Provision devices locally. Keep credentials, attendance logs and database files outside Git.
+/data/*.txt
+/data/*.txt.txt
+/data/*.db
+/data/*.sqlite*
